@@ -6,7 +6,7 @@ A site where you can play Tic-Tac-Toe with a neural network.
 2. Open the terminal in the downloaded project directory and run `npm install`.
 3. Run `npm run dev` and open localhost:3000 to view the page.
 
-## Recommended to visit
+## Wiki pages
 - Some page
 - Some page
 - Some page
